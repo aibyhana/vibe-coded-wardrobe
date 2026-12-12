@@ -1,0 +1,11 @@
+# My wardrobe photos stay private: never commit them.
+photos/
+clean/
+cut/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.HEIC
+.DS_Store
